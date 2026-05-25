@@ -63,7 +63,7 @@ sudo pacman -S --noconfirm --needed zathura zathura-pdf-poppler \
     pacman-contrib inetutils git-filter-repo \
     impala
 # Programming tools
-sudo pacman -S --noconfirm --needed mdformat mdformat-tables libvips
+sudo pacman -S --noconfirm --needed mdformat mdformat-tables libvips openslide
 
 # yay
 if ! command -v yay >/dev/null 2>&1; then
